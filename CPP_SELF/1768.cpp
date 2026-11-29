@@ -5,6 +5,13 @@
 //StringBuilder / String Concatenation - Efficiently building strings in loops to avoid O(n^2) complexity
 
 //Initial Solution:
+class Solution {
+public:
+    string mergeAlternately(string word1, string word2) {
+        
+
+    }
+};
 
 //Limitations:
 
