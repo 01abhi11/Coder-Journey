@@ -1,4 +1,4 @@
-//First Thought:
+//First Thought: string char arrange krne h one from strP then one from strQ
 
 //Theory: Strings - Understanding string indexing and character access
 //Two Pointers - Using multiple indices to traverse data structures simultaneously
