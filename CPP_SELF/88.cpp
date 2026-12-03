@@ -4,7 +4,13 @@
 // Two Pointers - Traversing arrays from different directions simultaneously
 // In-place Algorithms - Modifying data structures without using extra space
 
-//Initial Solution: 
+//Initial Solution:
+class Solution {
+public:
+    void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
+
+    }
+};
 
 //Limitations:
 
