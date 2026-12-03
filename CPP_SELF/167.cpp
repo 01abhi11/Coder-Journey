@@ -1,4 +1,4 @@
-//First Thought: 
+//First Thought: find out the index of elements whose sum is equals to target
 
 //Theory:
 
