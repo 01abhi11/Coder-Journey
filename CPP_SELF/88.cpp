@@ -16,6 +16,9 @@ public:
 };
 
 //Limitations:
+// 1. Suboptimal Time Complexity: Calling `sort()` on the combined array takes O((m + n) log(m + n)) time instead of the optimal O(m + n) linear time.
+// 2. Ignores Pre-Sorted Input: Both `nums1` (first m elements) and `nums2` are already sorted in non-decreasing order; full sorting re-sorts elements that are already ordered relative to each other.
+// 3. Auxiliary Stack Space: C++ `std::sort` (Introsort) uses O(log(m + n)) recursion stack space rather than strict O(1) auxiliary space.
 
 //Better/Optimal Solutions:
 
