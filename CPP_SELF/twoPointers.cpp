@@ -14,3 +14,5 @@
 // 5. Complexity Advantage:
 //    - Time Complexity: O(n) — each pointer traverses the structure at most once (total steps <= n).
 //    - Space Complexity: O(1) auxiliary space — uses only two pointer variables instead of extra hash maps or auxiliary arrays.
+
+// Sorting arranges elements into a specific order (such as ascending or descending), while the two-pointer technique uses two index variables to scan or compare elements across a data structure
