@@ -9,9 +9,7 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        if (nums.empty() = 0){
-            return 0;
-        }
+        if (nums.empty()) return 0;
         int i = 0;
         for (int j = 1; j < nums.size(); j++){
             if (nums[j] != nums[i]){
@@ -24,6 +22,9 @@ public:
 };
 
 //PseudoCode or Logic:
+//Check iff nums is empty then return 0
+//intialize i = 0; iterate for j starting from 1 to n-1 and compares consecutive elements if not equal then i increment till equal elements
+// return i + 1
 
 //Limitations:
 
