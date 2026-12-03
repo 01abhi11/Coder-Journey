@@ -7,13 +7,19 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
                 int i = 0;
-                for(j=0; j<=)
+                for(j=0; j<= length-1; j--){
+                    if (i+j) == target{
+                        return [i],[j];
+                    }
+
+                }
 
     }
 };
 
 //PseudoCode or Logic:
-// Initialise i = 0
+// Initialise i = 0 ;Initialise j from 0 to size-1;j decrement
+//check if i + j = target then return that indexes
 
 //Limitations:
 
