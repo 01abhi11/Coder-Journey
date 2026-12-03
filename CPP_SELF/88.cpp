@@ -21,7 +21,15 @@ public:
 // 3. Auxiliary Stack Space: C++ `std::sort` (Introsort) uses O(log(m + n)) recursion stack space rather than strict O(1) auxiliary space.
 
 //Better/Optimal Solutions:
+class Solution {
+public:
+    void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
+        int i = m - 1; //Points last valid element in nums1
+        int j = n - 1; //points last element in nums2
+        int k = m + n - 1; //points last element of merged array
 
+    }
+};
 
 //PseudoCode or Logic:
 // Copy second array into first and then arrange them in order in place
