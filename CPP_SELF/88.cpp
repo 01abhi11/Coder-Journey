@@ -5,7 +5,7 @@
 // In-place Algorithms - Modifying data structures without using extra space
 
 //Initial Solution:
-class Solution {
+/*class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
          for(int i = 0; i < n; i++) {
@@ -13,7 +13,7 @@ public:
          }
          sort(nums1.begin(), nums1.end());
     }
-};
+}; */
 
 //Limitations:
 // 1. Suboptimal Time Complexity: Calling `sort()` on the combined array takes O((m + n) log(m + n)) time instead of the optimal O(m + n) linear time.
@@ -21,6 +21,7 @@ public:
 // 3. Auxiliary Stack Space: C++ `std::sort` (Introsort) uses O(log(m + n)) recursion stack space rather than strict O(1) auxiliary space.
 
 //Better/Optimal Solutions:
+
 
 //PseudoCode or Logic:
 // Copy second array into first and then arrange them in order in place
