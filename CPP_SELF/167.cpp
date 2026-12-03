@@ -7,7 +7,7 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
                 int i = 0;
-                for(j=0; j<= length-1; j--){
+                for(int j=0; j<= numbers.size() - 1; j--){
                     if (i+j) == target{
                         return [i],[j];
                     }
