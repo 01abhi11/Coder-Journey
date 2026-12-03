@@ -47,10 +47,24 @@ public:
 };
 
 //PseudoCode or Logic:
-// Copy second array into first and then arrange them in order in place
+// 1. Initialize three pointers at the ends of the valid and total ranges:
+//    - `i = m - 1` (last real element in `nums1`)
+//    - `j = n - 1` (last element in `nums2`)
+//    - `k = m + n - 1` (last write position in `nums1`)
+// 2. While `j >= 0` (until all elements from `nums2` have been merged):
+//    - If `i >= 0 && nums1[i] > nums2[j]`:
+//      - Place `nums1[i]` at `nums1[k]`, then decrement `i--` and `k--`.
+//    - Else (`i < 0` or `nums2[j] >= nums1[i]`):
+//      - Place `nums2[j]` at `nums1[k]`, then decrement `j--` and `k--`.
+// 3. Stop when `j < 0`: any remaining elements in `nums1` (`0` to `i`) are already in their correct sorted positions.
 
 //Complexity Analysis:
+// - Time Complexity: O(m + n) — each pointer `i`, `j`, and `k` moves strictly leftward at most once across the arrays.
+// - Space Complexity: O(1) — merges entirely in-place inside `nums1` using only three integer pointers.
 
-//Pattern: Array TwoPointers Sorting
+//Pattern: Array, Two Pointers (Reverse / Back-to-Front Merge), Sorting
 
 //Learning:
+// 1. Merge Back-to-Front to Avoid Overwriting: Filling `nums1` from index `m + n - 1` downward uses the trailing `0` buffer first, avoiding O(m * n) element shifting.
+// 2. Loop Only While `j >= 0`: Once `nums2` is exhausted (`j < 0`), remaining front elements in `nums1` are already sorted in place; however, if `nums1` finishes first (`i < 0`), the loop continues copying the remaining `nums2` elements.
+// 3. Guard `i >= 0` Before Indexing `nums1[i]`: Prevents out-of-bounds access when all elements of `nums1` have been placed before `nums2` is empty (including when `m = 0`).
