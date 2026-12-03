@@ -1,8 +1,10 @@
 //First Thought:
 
-//Theory: 
+//Theory:
 
 //Initial Solution:
+
+//PseudoCode or Logic:
 
 //Limitations:
 
