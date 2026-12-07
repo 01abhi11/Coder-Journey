@@ -2,7 +2,8 @@
 
 //Theory:
 
-//Initial Solution: class Solution {
+//Initial Solution:
+/*class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
         int result;
@@ -22,11 +23,57 @@ public:
        }
 
     }
+}; */
+class Solution {
+public:
+    vector<vector<int>> threeSum(vector<int>& nums) {
+        vector<vector<int>> result;
+        sort(nums.begin(), nums.end());
+        int n = nums.size();
+
+        for (int i = 0; i < n - 2; i++) {
+            // Skip duplicate values for the first element
+            if (i > 0 && nums[i] == nums[i - 1]) continue;
+
+            // Optimization: if smallest possible value > 0, no triplet can sum to 0
+            if (nums[i] > 0) break;
+
+            int j = i + 1;
+            int k = n - 1;
+            int target = -nums[i];
+
+            while (j < k) {
+                int sum = nums[j] + nums[k];
+                if (sum < target) {
+                    j++;
+                } else if (sum > target) {
+                    k--;
+                } else {
+                    result.push_back({nums[i], nums[j], nums[k]});
+                    j++;
+                    k--;
+                    // Skip duplicate values for the second and third elements
+                    while (j < k && nums[j] == nums[j - 1]) j++;
+                    while (j < k && nums[k] == nums[k + 1]) k--;
+                }
+            }
+        }
+
+        return result;
+    }
 };
 
 //PseudoCode or Logic:
+//1. sort the nums
+//2. initialise the n to nums.size()
+//3. interate from i = 0(not leaving any element) to n-2, i++
+//4. 2. conditions: first is not greater than 0 and no duplicates
+//5. initialise j, k
+//6. iterate while j<k, init sum to nums[j] + nums[k] [for index]
+//7. 
 
-//Complexity Analysis:
+//Complexity Analysis: O(n^2)time sorting takes O(nlog n), outer+inner loop two pointer scan
+//O(1)space in place
 
 //Limitations:
 
