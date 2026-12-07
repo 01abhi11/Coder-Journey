@@ -1,4 +1,4 @@
-//First Thought: 
+//First Thought: area from given nums index element
 
 //Theory:
 
