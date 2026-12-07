@@ -1,4 +1,4 @@
-//First Thought:
+//First Thought: 
 
 //Theory:
 
