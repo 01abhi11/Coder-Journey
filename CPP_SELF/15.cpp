@@ -64,13 +64,14 @@ public:
 };
 
 //PseudoCode or Logic:
-//1. sort the nums
+//1. make result vector and sort the nums
 //2. initialise the n to nums.size()
 //3. interate from i = 0(not leaving any element) to n-2, i++
 //4. 2. conditions: first is not greater than 0 and no duplicates
 //5. initialise j, k
 //6. iterate while j<k, init sum to nums[j] + nums[k] [for index]
-//7. 
+//7. check for sum == target and push back them to result vector
+//8. return result
 
 //Complexity Analysis: O(n^2)time sorting takes O(nlog n), outer+inner loop two pointer scan
 //O(1)space in place
