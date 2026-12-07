@@ -5,7 +5,8 @@
 //Initial Solution: class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-           
+           for (int i = 1; i < nums.size(); i++){
+            nums[i] = -(nums[j] + nums[k])
     }
 };
 
