@@ -3,6 +3,12 @@
 //Theory:
 
 //Initial Solution:
+class Solution {
+public:
+    int maxArea(vector<int>& height) {
+                 
+    }
+};
 
 //PseudoCode or Logic:
 
