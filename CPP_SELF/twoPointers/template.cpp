@@ -1,14 +1,8 @@
-//First Thought: area from given nums index element
+//First Thought:
 
 //Theory:
 
 //Initial Solution:
-class Solution {
-public:
-    int maxArea(vector<int>& height) {
-                 
-    }
-};
 
 //PseudoCode or Logic:
 
