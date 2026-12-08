@@ -23,9 +23,32 @@ public:
 
 //Complexity Analysis: O(n*k)time
 
-//Limitations:
+//Limitations: TLE
 
 //Better/Optimal Solutions:
+class Solution {
+public:
+    bool containsNearbyDuplicate(vector<int>& nums, int k) {
+        unordered_set<int> window;
+
+        for (int i = 0; i < (int)nums.size(); i++) {
+            // 1. Check if nums[i] already exists within the last k elements
+            if (window.count(nums[i])) {
+                return true;
+            }
+
+            // 2. Add current element to the sliding window
+            window.insert(nums[i]);
+
+            // 3. Keep window size <= k by removing the element that slides out on the left
+            if ((int)window.size() > k) {
+                window.erase(nums[i - k]);
+            }
+        }
+
+        return false;
+    }
+};
 
 //PseudoCode or Logic:
 // 1. Initialize an empty `unordered_set<int> window` to store the most recent `k` elements.
