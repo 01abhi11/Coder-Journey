@@ -41,7 +41,7 @@ public:
 //Complexity Analysis: time: O(n), n is number of elements in price, space: O(1), 2 int var only minPrice,maxProfit
 
 
-//Pattern: Arrays
+//Pattern: Arrays SlidingWindows
 
 // 1. Constraint Check First: n <= 10^5 means O(n^2) (~10^10 ops) will TLE; aim for O(n) or O(n log n).
 // 2. Prefix State Tracking: Instead of nested loops looking backward/forward, maintain a running state (like min_so_far or max_so_far) in a single pass.

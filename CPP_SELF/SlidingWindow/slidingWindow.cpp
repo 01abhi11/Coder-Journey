@@ -13,8 +13,7 @@
 //When to Identify Sliding Window Problems:
 // - Input is a linear sequence (array, vector, or string).
 // - Asks for a contiguous subarray or substring (not a non-contiguous subsequence).
-// - Goal involves finding the longest, shortest, count, or max/min sum/average
-//   of a subrange that satisfies a given condition.
+// - Goal involves finding the longest, shortest, count, or max/min sum/average of a subrange that satisfies a given condition.
 
 //Core Mechanics (3-Step Pattern):
 // 1. Expand Right: Advance `right` pointer in the outer loop and include `arr[right]`
