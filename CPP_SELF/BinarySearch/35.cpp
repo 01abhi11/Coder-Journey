@@ -11,7 +11,11 @@ public:
 };
 
 //PseudoCode or Logic:
-//1. 
+//1. find by binary search
+//2. low + (high-low)/2
+//3. if target is == mid then return that index
+//4. while target is found
+//5. if target is not found in given array then compare it with elements and find index where it will fit
 
 //Complexity Analysis:
 
