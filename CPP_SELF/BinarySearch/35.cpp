@@ -3,8 +3,15 @@
 //Theory:
 
 //Initial Solution:
+class Solution {
+public:
+    int searchInsert(vector<int>& nums, int target) {
+
+    }
+};
 
 //PseudoCode or Logic:
+//1. 
 
 //Complexity Analysis:
 
