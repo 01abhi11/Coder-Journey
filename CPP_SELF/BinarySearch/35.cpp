@@ -1,4 +1,4 @@
-//First Thought:
+//First Thought: sorted array and target is given if target is present in array then return that target index otherwise give that index where target will fit in sorted array
 
 //Theory:
 
